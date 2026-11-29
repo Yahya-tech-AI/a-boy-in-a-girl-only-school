@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0913" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex, follow" />
+    <title>404 — Lost Chapter | A Boy in a GIRL-ONLY School</title>
+    <meta
+      name="description"
+      content="This chapter seems to be missing. Return to the world of A Boy in a GIRL-ONLY School by Yaya."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="A Boy in a GIRL-ONLY School" />
+    <meta
+      property="og:title"
+      content="404 — Lost Chapter | A Boy in a GIRL-ONLY School"
+    />
+    <meta
+      property="og:description"
+      content="The page you're looking for has gone off-script. Find your way back to the story."
+    />
+    <meta property="og:image" content="https://girl-only.cc.cd/cover.png" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0913'/%3E%3Crect x='1' y='1' width='62' height='62' rx='15' fill='none' stroke='%23e7cba0' stroke-opacity='.65'/%3E%3Cpath d='M32 20 C22 7 9 20 18 30 L32 44 L46 30 C55 20 42 7 32 20Z' fill='none' stroke='%23c7a5fa' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M32 13 L35 21 L43 24 L35 27 L32 35 L29 27 L21 24 L29 21Z' fill='%23e7cba0'/%3E%3Ccircle cx='47' cy='45' r='3' fill='%23e9a6cf'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b0913;
+        --panel: #15111f;
+        --panel2: #1c1729;
+        --purple: #a78bfa;
+        --rose: #d9a0b7;
+        --gold: #e7cba0;
+        --text: #f8f2ed;
+        --muted: #b9afc5;
+        --border: rgba(215, 190, 255, 0.17);
+        --display: "Cinzel", Georgia, serif;
+        --story: "Lora", Georgia, serif;
+        --ui: "DM Sans", system-ui, sans-serif;
+        --max: 1120px;
+        --nav-h: 76px;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        min-height: 100%;
+        scroll-behavior: smooth;
+      }
+      body {
+        min-height: 100vh;
+        margin: 0;
+        overflow-x: hidden;
+        background:
+          radial-gradient(ellipse at 80% 0%, #26183d 0, transparent 38%),
+          var(--bg);
+        color: var(--text);
+        font: 16px/1.7 var(--ui);
+        display: flex;
+        flex-direction: column;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      button,
+      a {
+        -webkit-tap-highlight-color: transparent;
+      }
+      a:focus-visible,
+      button:focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 4px;
+      }
+      body::selection {
+        background: #ff8c42;
+        color: #171717;
+      }
+      ::selection {
+        background: #ff8c42;
+        color: #171717;
+      }
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #100d1b;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: linear-gradient(#a78bfa, #e9a6cf);
+        border: 2px solid #100d1b;
+        border-radius: 20px;
+      }
+      .container {
+        width: min(var(--max), 90%);
+        margin-inline: auto;
+      }
+      .topline {
+        height: 3px;
+        background: linear-gradient(90deg, var(--purple), #f0abcf);
+        box-shadow: 0 0 14px #a78bfa70;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: #0b0913e8;
+        border-bottom: 1px solid var(--border);
+        backdrop-filter: blur(16px);
+      }
+      nav {
+        min-height: var(--nav-h);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+      .logo {
+        display: flex;
+        flex-direction: column;
+        font: 900 0.9rem/1.25 var(--display);
+        letter-spacing: 0.1em;
+      }
+      .logo span:last-child {
+        color: var(--rose);
+        font-size: 0.75em;
+        letter-spacing: 0.2em;
+      }
+      .navlinks {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        color: var(--muted);
+        font-size: 0.88rem;
+        font-weight: 600;
+      }
+      .navlinks a:hover {
+        color: var(--gold);
+      }
+      .menu {
+        display: none;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 8px 12px;
+        background: #ffffff08;
+        color: var(--text);
+        cursor: pointer;
+      }
+      main {
+        flex: 1;
+        display: grid;
+        place-items: center;
+        position: relative;
+        isolation: isolate;
+        padding: 68px 0 82px;
+      }
+      .ambient {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        pointer-events: none;
+        z-index: -1;
+      }
+      .ambient::before,
+      .ambient::after {
+        content: "";
+        position: absolute;
+        width: min(65vw, 650px);
+        aspect-ratio: 1;
+        border: 1px solid #a78bfa18;
+        border-radius: 50%;
+        left: 50%;
+        top: 47%;
+        transform: translate(-50%, -50%);
+        box-shadow:
+          0 0 100px #a78bfa0c,
+          inset 0 0 100px #a78bfa08;
+      }
+      .ambient::after {
+        width: min(48vw, 480px);
+        border-color: #e7cba022;
+      }
+      .spark {
+        position: absolute;
+        width: 4px;
+        height: 4px;
+        border-radius: 50%;
+        background: var(--gold);
+        box-shadow: 0 0 14px var(--gold);
+        opacity: 0.65;
+        animation: drift 6s ease-in-out infinite;
+      }
+      .spark:nth-child(1) {
+        left: 13%;
+        top: 24%;
+        animation-delay: -1s;
+      }
+      .spark:nth-child(2) {
+        left: 82%;
+        top: 20%;
+        animation-delay: -3s;
+      }
+      .spark:nth-child(3) {
+        left: 22%;
+        top: 76%;
+        animation-delay: -4s;
+      }
+      .spark:nth-child(4) {
+        left: 76%;
+        top: 72%;
+        animation-delay: -2s;
+      }
+      .spark:nth-child(5) {
+        left: 50%;
+        top: 12%;
+        animation-delay: -5s;
+      }
+      @keyframes drift {
+        0%,
+        100% {
+          transform: translateY(0) scale(0.8);
+          opacity: 0.3;
+        }
+        50% {
+          transform: translateY(-22px) scale(1.5);
+          opacity: 1;
+        }
+      }
+      .error-wrap {
+        width: min(760px, 90%);
+        text-align: center;
+        position: relative;
+      }
+      .seal {
+        width: 76px;
+        height: 76px;
+        margin: 0 auto 20px;
+        display: grid;
+        place-items: center;
+        border: 1px solid #e7cba080;
+        border-radius: 50%;
+        background: linear-gradient(145deg, #a78bfa22, #e9a6cf18);
+        color: var(--gold);
+        font-size: 2rem;
+        box-shadow: 0 0 42px #a78bfa22;
+        animation: sealFloat 4s ease-in-out infinite;
+      }
+      @keyframes sealFloat {
+        50% {
+          transform: translateY(-7px) rotate(5deg);
+          box-shadow: 0 0 58px #a78bfa40;
+        }
+      }
+      .eyebrow {
+        color: var(--gold);
+        font-size: 0.76rem;
+        font-weight: 800;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+      }
+      .code {
+        margin: 2px 0 -8px;
+        font: 900 clamp(6rem, 20vw, 12rem)/0.95 var(--display);
+        letter-spacing: -0.08em;
+        background: linear-gradient(
+          120deg,
+          #c4b5fd 5%,
+          #f0abcf 52%,
+          #e7cba0 92%
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        filter: drop-shadow(0 12px 35px #a78bfa28);
+      }
+      h1 {
+        margin: 22px 0 12px;
+        font: 800 clamp(1.65rem, 5vw, 2.7rem)/1.2 var(--display);
+      }
+      .gradient {
+        background: linear-gradient(100deg, #c4b5fd, #f0abcf 55%, #e7cba0);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .story {
+        max-width: 590px;
+        margin: 0 auto;
+        color: var(--muted);
+        font: 1.06rem/1.9 var(--story);
+      }
+      .story em {
+        color: #e8c9dc;
+      }
+      .chapter-note {
+        width: fit-content;
+        max-width: 100%;
+        margin: 28px auto 0;
+        padding: 10px 16px;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        color: #d9cde4;
+        background: #15111f9c;
+        font-size: 0.78rem;
+        letter-spacing: 0.06em;
+      }
+      .chapter-note span {
+        color: var(--rose);
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 30px;
+      }
+      .btn {
+        min-height: 48px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        border: 1px solid transparent;
+        border-radius: 999px;
+        padding: 12px 21px;
+        font: 800 0.9rem var(--ui);
+        cursor: pointer;
+        transition:
+          transform 0.2s,
+          filter 0.2s,
+          border-color 0.2s;
+      }
+      .btn:hover {
+        transform: translateY(-3px);
+        filter: brightness(1.08);
+      }
+      .btn-primary {
+        background: linear-gradient(110deg, #a78bfa, #d9a0b7);
+        color: #17111f;
+        box-shadow: 0 8px 26px #a78bfa30;
+      }
+      .btn-secondary {
+        background: #ffffff08;
+        border-color: var(--border);
+        color: var(--text);
+      }
+      .btn-secondary:hover {
+        border-color: #d9a0b766;
+      }
+      .back-hint {
+        margin-top: 17px;
+        color: #8f849d;
+        font-size: 0.78rem;
+      }
+      .back-hint kbd {
+        padding: 3px 7px;
+        border: 1px solid var(--border);
+        border-radius: 5px;
+        color: #d9cde4;
+        background: #ffffff08;
+        font: inherit;
+      }
+      footer {
+        border-top: 1px solid var(--border);
+        padding: 25px 0 32px;
+        color: var(--muted);
+        font-size: 0.82rem;
+      }
+      footer .container {
+        display: flex;
+        justify-content: space-between;
+        gap: 18px;
+        flex-wrap: wrap;
+      }
+      footer strong {
+        color: var(--text);
+        font-family: var(--display);
+        letter-spacing: 0.04em;
+      }
+      footer a {
+        color: var(--gold);
+      }
+      footer a:hover {
+        text-decoration: underline;
+      }
+      @media (max-width: 620px) {
+        :root {
+          --nav-h: 68px;
+        }
+        .navlinks {
+          display: none;
+          position: absolute;
+          top: calc(var(--nav-h) - 1px);
+          left: 0;
+          right: 0;
+          padding: 18px 5%;
+          background: #100d1bf7;
+          border-bottom: 1px solid var(--border);
+          flex-direction: column;
+          align-items: stretch;
+        }
+        .navlinks.open {
+          display: flex;
+        }
+        .navlinks a {
+          padding: 5px 0;
+        }
+        .menu {
+          display: block;
+        }
+        main {
+          padding: 54px 0 64px;
+        }
+        .chapter-note {
+          border-radius: 14px;
+        }
+        footer .container {
+          display: block;
+        }
+        footer span {
+          display: block;
+          margin-top: 7px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+      .secret-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: none;
+        place-items: center;
+        padding: 22px;
+        background: #080610dd;
+        backdrop-filter: blur(12px);
+      }
+
+      .secret-overlay.show {
+        display: grid;
+      }
+
+      .secret-card {
+        width: min(460px, 100%);
+        padding: 32px 26px;
+        text-align: center;
+        border: 1px solid #e7cba080;
+        border-radius: 22px;
+        background: radial-gradient(circle at top, #39264f, #15111f 68%);
+        box-shadow:
+          0 24px 90px #0009,
+          0 0 45px #a78bfa25;
+      }
+
+      .secret-card h2 {
+        font-family: var(--display);
+      }
+
+      .secret-card p {
+        color: var(--muted);
+        font-family: var(--story);
+        line-height: 1.8;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topline" aria-hidden="true"></div>
+    <header>
+      <nav class="container" aria-label="Main navigation">
+        <a class="logo" href="/" aria-label="A Boy in a GIRL-ONLY School home">
+          <span>A BOY IN A</span><span>GIRL-ONLY BOARDING SCHOOL</span>
+        </a>
+        <button
+          class="menu"
+          id="menuButton"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navlinks"
+        >
+          Menu ☰
+        </button>
+        <div class="navlinks" id="navlinks">
+          <a href="/">Home</a>
+          <a href="/#blurbpreview">Blurb Preview</a>
+          <a href="/#characters">Characters</a>
+          <a href="/make-your-character.html">Make Your Character</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="ambient" aria-hidden="true">
+        <i class="spark"></i><i class="spark"></i><i class="spark"></i
+        ><i class="spark"></i><i class="spark"></i>
+      </div>
+      <section class="error-wrap" aria-labelledby="errorTitle">
+        <div class="seal" aria-hidden="true">✦</div>
+        <div class="eyebrow">The academy archives · Missing page</div>
+        <div class="code" aria-label="Error 404">404</div>
+        <h1 id="errorTitle">
+          You've wandered into a <span class="gradient">lost chapter.</span>
+        </h1>
+        <p class="story">
+          The hallway goes quiet. The page you were looking for isn't in the
+          archives. Maybe it was moved, maybe it never existed — either way,
+          <em>this isn't where the story ends.</em>
+        </p>
+        <div class="chapter-note">
+          <span>ARCHIVE STATUS:</span> Page not found · Your adventure is still
+          intact
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="/index.html"
+            >⌂ &nbsp; Return to the homepage</a
+          >
+          <button class="btn btn-secondary" id="backButton" type="button">
+            ← &nbsp; Go back
+          </button>
+        </div>
+        <p class="back-hint">
+          Quick escape: press <kbd>Alt</kbd> + <kbd>←</kbd> to return to your
+          previous page.
+        </p>
+      </section>
+    </main>
+    <div class="secret-overlay" id="secretOverlay">
+      <div class="secret-card">
+        <div style="font-size: 2.2rem; color: #e7cba0">✦</div>
+        <div class="eyebrow">CLASSIFIED ARCHIVE · 001</div>
+
+        <h2 class="gradient">Secret chapter unlocked!</h2>
+
+        <p>
+          Plot twist: you were never truly lost. You just discovered a page the
+          academy tried to hide.
+        </p>
+
+        <p>
+          <em> "Some stories hide their best parts between the lines." </em>
+        </p>
+
+        <button class="btn btn-primary" id="closeSecret">
+          Back to the archives
+        </button>
+
+        <p>YAYA was here.</p>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <strong>A Boy in a GIRL-ONLY Boarding School</strong>
+        <span
+          >An original story by Yaya ·
+          <a href="/index.html">Return to the main website ↗</a></span
+        >
+      </div>
+    </footer>
+
+    <script>
+      (() => {
+        const menuButton = document.getElementById("menuButton");
+        const navlinks = document.getElementById("navlinks");
+        menuButton.addEventListener("click", () => {
+          const open = navlinks.classList.toggle("open");
+          menuButton.setAttribute("aria-expanded", String(open));
+        });
+
+        document.getElementById("backButton").addEventListener("click", () => {
+          if (window.history.length > 1) {
+            window.history.back();
+          } else {
+            window.location.assign("/");
+          }
+        });
+      })();
+      const overlay = document.getElementById("secretOverlay");
+      const closeBtn = document.getElementById("closeSecret");
+      const seal = document.querySelector(".seal");
+
+      let typed = "";
+      let clicks = 0;
+      let clickTimer;
+
+      function unlockSecret() {
+        overlay.classList.add("show");
+      }
+
+      function closeSecret() {
+        overlay.classList.remove("show");
+      }
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeSecret();
+
+        if (e.key.length === 1) {
+          typed = (typed + e.key.toLowerCase()).slice(-4);
+
+          if (typed === "yaya") {
+            typed = "";
+            unlockSecret();
+          }
+        }
+      });
+
+      seal.addEventListener("click", () => {
+        clicks++;
+        clearTimeout(clickTimer);
+
+        if (clicks >= 5) {
+          clicks = 0;
+          unlockSecret();
+        } else {
+          clickTimer = setTimeout(() => (clicks = 0), 1800);
+        }
+      });
+
+      closeBtn.addEventListener("click", closeSecret);
+      overlay.addEventListener("click", (e) => {
+        if (e.target === overlay) closeSecret();
+      });
+    </script>
+  </body>
+</html>

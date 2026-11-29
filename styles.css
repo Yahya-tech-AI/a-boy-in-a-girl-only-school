@@ -818,3 +818,100 @@ textarea::placeholder {
     transform: none;
   }
 }
+/* MOCKUP PREVIEW SECTION */
+
+.mockup-section {
+  padding: 110px 0;
+  background:
+    radial-gradient(
+      ellipse at 50% 45%,
+      rgba(167, 139, 250, 0.10),
+      transparent 65%
+    ),
+    #100d1b;
+  text-align: center;
+}
+
+.mockup-section .section-title {
+  margin-bottom: 16px;
+}
+
+.mockup-section .section-intro {
+  max-width: 620px;
+  margin: 0 auto 45px;
+}
+
+/* Mockup frame */
+
+.mockup-frame {
+  position: relative;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #a78bfa,
+    #e9a6cf,
+    #e7cba0
+  );
+
+  border-radius: 24px;
+
+  box-shadow:
+    0 0 30px rgba(167, 139, 250, 0.18),
+    0 25px 70px rgba(0, 0, 0, 0.4);
+
+  overflow: hidden;
+  transition: transform 0.35s ease,
+              box-shadow 0.35s ease;
+}
+
+.mockup-frame:hover {
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 0 45px rgba(167, 139, 250, 0.3),
+    0 30px 80px rgba(0, 0, 0, 0.5);
+}
+
+.mockup-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  object-fit: contain;
+  background: #100d1b;
+}
+
+.mockup-caption {
+  padding: 16px 10px 6px;
+
+  color: #e7cba0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+/* Mobile */
+
+@media (max-width: 620px) {
+  .mockup-section {
+    padding: 75px 0;
+  }
+
+  .mockup-frame {
+    padding: 7px;
+    border-radius: 17px;
+  }
+
+  .mockup-frame img {
+    border-radius: 11px;
+  }
+
+  .mockup-caption {
+    font-size: 0.6rem;
+    letter-spacing: 1.5px;
+  }
+}
